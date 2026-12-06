@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T07:36:00.517Z",
+  "updatedAt": "2026-12-06T07:36:10.113Z",
   "problems": [
     {
       "frontendId": "9",
@@ -24,6 +24,26 @@
           "path": "0009-palindrome-number/0009-palindrome-number.py",
           "sha": "a8c21b74f54d3997e84251ef2a7447dba77da1e7",
           "lastSyncedAt": "2026-12-06T07:36:00.517Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "0412-fizz-buzz/",
+      "readmePath": "0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0412-fizz-buzz.py",
+          "path": "0412-fizz-buzz/0412-fizz-buzz.py",
+          "sha": "061cec4da14284e477bd7646a52afeba6bf36194",
+          "lastSyncedAt": "2026-12-06T07:36:10.113Z"
         }
       ]
     }
